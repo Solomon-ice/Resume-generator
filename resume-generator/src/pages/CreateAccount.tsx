@@ -7,8 +7,8 @@ import {
 } from "@/components/ui/field"
 
 import { Input } from "@/components/ui/input"
-import { Card, CardContent, CardTitle } from "../src/components/ui/card"
-import { Button } from "../src/components/ui/button"
+import { Card, CardContent, CardTitle } from "../components/ui/card"
+import { Button } from "../components/ui/button"
 import { Github } from "lucide-react"
 import { FaGoogle } from "react-icons/fa6";
 

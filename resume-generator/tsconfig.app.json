@@ -30,5 +30,5 @@
       ]
     }
   },
-  "include": ["src", "pages/CreateAccount.tsx"]
+  "include": ["src", "src/pages/CreateAccount.tsx"]
 }
